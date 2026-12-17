@@ -1,0 +1,369 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "image1": {
+    "src": "/assets/img/logo-mark.svg",
+    "alt": "",
+    "title": null,
+    "width": 44,
+    "height": 44,
+    "loading": "eager"
+  },
+  "text1": "Butter & Bloom",
+  "text2": "Pastel Candy Patisserie",
+  "link2": {
+    "text": "Cakes",
+    "href": "/#menu",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Custom cake",
+    "href": "/#builder",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Cupcakes",
+    "href": "/?tab=Cupcake#menu",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Pastries",
+    "href": "/?tab=Pastry#menu",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Occasions",
+    "href": "/#occasions",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link7": {
+    "text": "Reviews",
+    "href": "/#reviews",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text3": "Bag",
+  "text4": "0",
+  "image2": {
+    "src": "/assets/img/logo-mark.svg",
+    "alt": "",
+    "title": null,
+    "width": 44,
+    "height": 44,
+    "loading": "eager"
+  },
+  "text5": "Butter & Bloom",
+  "text6": "Pastel Candy Patisserie",
+  "text7": "Cakes",
+  "text8": "Everyday & celebration",
+  "text9": "Custom cake",
+  "text10": "Design your own",
+  "text11": "Cupcakes",
+  "text12": "Boxes of six",
+  "text13": "Pastries",
+  "text14": "Fresh from the oven",
+  "text15": "Occasions",
+  "text16": "Six sweet moments",
+  "text17": "Reviews",
+  "text18": "1,200+ celebrations",
+  "text19": "Order on WhatsApp",
+  "text20": "+880 1817 807594",
+  "text21": "Checkout",
+  "text22": "Almost cake time.",
+  "text23": "Add the delivery details and we will write the whole order into a WhatsApp message for you to send. No payment is taken on this page.",
+  "text24": "1",
+  "text25": "Who is it for?",
+  "text26": "Full name",
+  "text27": "Phone number",
+  "text28": "Recipient name",
+  "text29": "if it is a surprise",
+  "text30": "Full address",
+  "text31": "Area",
+  "text32": "District",
+  "text33": "2",
+  "text34": "When should it arrive?",
+  "text35": "Delivery date",
+  "text36": "Time slot",
+  "text37": "two-to-three hour window",
+  "text38": "3",
+  "text39": "Delivery zone",
+  "text40": "Inside Dhaka",
+  "text41": "Same-day before cutoff",
+  "text42": "৳70",
+  "text43": "Outside Dhaka",
+  "text44": "Courier, next-day",
+  "text45": "৳150",
+  "text46": "4",
+  "text47": "Anything else?",
+  "text48": "Note for the baker",
+  "text49": "optional",
+  "text50": "Save these details for next time",
+  "text51": "Clear saved details",
+  "text52": "Confirm order on WhatsApp",
+  "text53": "Nothing is sent until you press send in WhatsApp. The advance is arranged there, directly with us.",
+  "text54": "Your order",
+  "text55": "0 items",
+  "text56": "Subtotal",
+  "text57": "৳0",
+  "text58": "Delivery ·",
+  "text59": "Inside Dhaka",
+  "text60": "৳0",
+  "text61": "Total",
+  "text62": "৳0",
+  "text63": "Advance to confirm (",
+  "text64": "50",
+  "text65": "৳0",
+  "text66": "We confirm your date and the advance on WhatsApp. The balance is paid in cash or bKash when the cake arrives.",
+  "text67": "Edit your bag",
+  "image3": {
+    "src": "/assets/img/fallback-cake.svg",
+    "alt": "",
+    "title": null,
+    "width": 140,
+    "height": 140,
+    "loading": "eager"
+  },
+  "text68": "Your bag is empty",
+  "text69": "No cake to check out yet.",
+  "text70": "Pick something from the counter first — cakes, cupcakes, cookies or a dessert box.",
+  "link8": {
+    "text": "Browse the menu",
+    "href": "/#menu",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text71": "One last step",
+  "text72": "Your order is ready on WhatsApp.",
+  "text73": "Press send in the WhatsApp tab and we will reply with the advance details. Nothing is confirmed until you do — no payment has been taken here.",
+  "text74": "Items",
+  "text75": "Delivery",
+  "text76": "Total",
+  "text77": "Advance",
+  "link9": {
+    "text": "Keep browsing",
+    "href": "/#menu",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link10": {
+    "text": "Open WhatsApp again",
+    "href": "#",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "image4": {
+    "src": "/assets/img/logo-mark.svg",
+    "alt": "",
+    "title": null,
+    "width": 44,
+    "height": 44,
+    "loading": "eager"
+  },
+  "text78": "Butter & Bloom",
+  "text79": "Pastel Candy Patisserie",
+  "text80": "A small Dhaka patisserie making celebration cakes, cupcakes and dessert boxes in pastel colours. Baked to order, delivered fresh, never kept overnight.",
+  "text81": "ঢাকার ওভেন থেকে, আপনার দরজায়।",
+  "text82": "Menu",
+  "link11": {
+    "text": "Celebration cakes",
+    "href": "/#menu",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link12": {
+    "text": "Cupcakes",
+    "href": "/?tab=Cupcake#menu",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link13": {
+    "text": "Pastries",
+    "href": "/?tab=Pastry#menu",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link14": {
+    "text": "Cookies",
+    "href": "/?tab=Cookie#menu",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link15": {
+    "text": "Dessert boxes",
+    "href": "/?tab=Dessert%20box#menu",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link16": {
+    "text": "Build your own cake",
+    "href": "/#builder",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link17": {
+    "text": "Weddings & occasions",
+    "href": "/#occasions",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link18": {
+    "text": "Best sellers",
+    "href": "/#bestsellers",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text83": "Help",
+  "link19": {
+    "text": "How to order",
+    "href": "/#how",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link20": {
+    "text": "Lead times",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "Advance & refunds",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link22": {
+    "text": "Delivery areas & charges",
+    "href": "/policy#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "Reviews",
+    "href": "/#reviews",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link24": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link25": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link26": {
+    "text": "FAQ",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text84": "Find us",
+  "text85": "+880 1817 807594",
+  "text86": "WhatsApp · orders & questions",
+  "text87": "+880 1817 807594",
+  "text88": "hello@butterandbloom.bd",
+  "text89": "House 12, Road 7, Dhanmondi, Dhaka 1205",
+  "text90": "9:00 AM – 10:00 PM, every day",
+  "link27": {
+    "text": "Get offers on WhatsApp",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text91": "Pick your bake",
+  "text92": "Choose date & slot",
+  "text93": "Send on WhatsApp",
+  "text94": "Pay",
+  "text95": "50",
+  "text96": "% advance",
+  "text97": "Fresh delivery",
+  "link28": {
+    "text": "Delivery charges",
+    "href": "/policy#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text98": "2026",
+  "text99": "Butter & Bloom",
+  "text100": ". Baked in Dhaka. All rights reserved.",
+  "link29": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link30": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link31": {
+    "text": "Refund policy",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link32": {
+    "text": "Delivery policy",
+    "href": "/policy#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link33": {
+    "text": "Back to top",
+    "href": "#top",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text101": "bKash",
+  "text102": "Nagad",
+  "text103": "Cash on delivery",
+  "text104": "SSL secured"
+}

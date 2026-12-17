@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-label="Illustration of a layered celebration cake">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFEDE4"/>
+      <stop offset="1" stop-color="#FFF7F2"/>
+    </linearGradient>
+    <linearGradient id="sponge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF7F2"/>
+      <stop offset="1" stop-color="#FFE0CE"/>
+    </linearGradient>
+    <linearGradient id="frost" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#FFD9E2"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <circle cx="470" cy="120" r="70" fill="#FFE29A" opacity=".55"/>
+  <circle cx="120" cy="470" r="46" fill="#9ED8B5" opacity=".45"/>
+  <ellipse cx="300" cy="470" rx="190" ry="30" fill="#3D2622" opacity=".08"/>
+  <path d="M150 350c0-16 13-29 29-29h242c16 0 29 13 29 29v86H150z" fill="url(#sponge)"/>
+  <path d="M150 315h300v56c-25 0-25 28-50 28s-25-28-50-28-25 28-50 28-25-28-50-28-25 28-50 28-25-28-50-28-25 28-50 28v-84z" fill="url(#frost)"/>
+  <path d="M205 245h190v70H205z" fill="url(#sponge)"/>
+  <path d="M205 210h190v52c-22 0-22 28-44 28s-22-28-44-28-22 28-44 28-22-28-44-28-22 28-44 28v-80z" fill="url(#frost)"/>
+  <g fill="#FF6B8B">
+    <circle cx="195" cy="350" r="7"/>
+    <circle cx="250" cy="370" r="6"/>
+    <circle cx="310" cy="345" r="7"/>
+    <circle cx="370" cy="372" r="6"/>
+    <circle cx="420" cy="350" r="7"/>
+  </g>
+  <g fill="#9ED8B5">
+    <circle cx="225" cy="400" r="6"/>
+    <circle cx="285" cy="415" r="6"/>
+    <circle cx="345" cy="398" r="6"/>
+    <circle cx="405" cy="415" r="6"/>
+  </g>
+  <g fill="#FFE29A">
+    <circle cx="265" cy="265" r="6"/>
+    <circle cx="300" cy="255" r="6"/>
+    <circle cx="335" cy="270" r="6"/>
+  </g>
+  <path d="M300 160c-17-19-40-14-40 5 0 15 21 25 40 35 19-10 40-20 40-35 0-19-23-24-40-5z" fill="#FF6B8B"/>
+  <path d="M300 160c0-19 11-31 28-34" fill="none" stroke="#4F9E70" stroke-width="10" stroke-linecap="round"/>
+  <path d="M140 455h320" stroke="#3D2622" stroke-opacity=".12" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="300" cy="300" r="248" fill="none" stroke="#FF6B8B" stroke-opacity=".3" stroke-width="2" stroke-dasharray="4 12"/>
+</svg>

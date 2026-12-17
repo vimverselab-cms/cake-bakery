@@ -1,0 +1,26 @@
+{
+  "title": "Cake details — baked to order in Dhaka",
+  "description": "See sizes, flavours, eggless options and delivery details, then order this bake on WhatsApp. Prices in BDT, baked fresh in Dhaka.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/10891147/pexels-photo-10891147.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Cake details — baked to order",
+    "description": "Choose a size, add a message and order on WhatsApp. Baked fresh in Dhaka.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": null,
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#FFF7F2\">"
+  ]
+}

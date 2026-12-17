@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Cake with a cherry">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFE3EA"/>
+      <stop offset="1" stop-color="#FFF3D1"/>
+    </linearGradient>
+    <linearGradient id="sponge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF7F2"/>
+      <stop offset="1" stop-color="#FFE3D3"/>
+    </linearGradient>
+    <linearGradient id="frost" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFDFB"/>
+      <stop offset="1" stop-color="#FFD9E2"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="19" fill="url(#bg)"/>
+  <circle cx="46" cy="17" r="7" fill="#FFE29A" opacity=".55"/>
+  <path d="M13 40c0-2.2 1.8-4 4-4h30c2.2 0 4 1.8 4 4v8H13z" fill="url(#sponge)"/>
+  <path d="M13 34h38v7c-3.2 0-3.2 3-6.4 3s-3.2-3-6.4-3-3.2 3-6.4 3-3.2-3-6.4-3-3.2 3-6.4 3S13 41 13 41z" fill="url(#frost)"/>
+  <path d="M21 29h22v7H21z" fill="url(#sponge)"/>
+  <path d="M21 25h22v5c-2.8 0-2.8 2.6-5.5 2.6S34.8 30 32 30s-2.8 2.6-5.5 2.6S23.8 30 21 30z" fill="url(#frost)"/>
+  <g fill="#FF6B8B">
+    <circle cx="24" cy="38" r="1.3"/>
+    <circle cx="31" cy="40" r="1.3"/>
+    <circle cx="38" cy="37" r="1.3"/>
+    <circle cx="44" cy="40" r="1.3"/>
+  </g>
+  <g fill="#9ED8B5">
+    <circle cx="27" cy="45" r="1.2"/>
+    <circle cx="35" cy="44" r="1.2"/>
+    <circle cx="42" cy="46" r="1.2"/>
+  </g>
+  <path d="M33 18c-2.4-2.6-5.6-1.9-5.6.6 0 2 3 3.4 5.6 4.8 2.6-1.4 5.6-2.8 5.6-4.8 0-2.5-3.2-3.2-5.6-.6z" fill="#FF6B8B"/>
+  <path d="M33 17c0-2.6 1.6-4.3 4-4.6" fill="none" stroke="#4F9E70" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M10 53.5h44" stroke="#3D2622" stroke-opacity=".18" stroke-width="2.4" stroke-linecap="round"/>
+</svg>

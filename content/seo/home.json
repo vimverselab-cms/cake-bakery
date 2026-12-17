@@ -1,0 +1,26 @@
+{
+  "title": "Custom Cakes & Bakery in Dhaka — Baked with love, delivered fresh",
+  "description": "Celebration cakes, custom cakes, cupcakes, pastries and dessert boxes baked fresh in Dhaka. Choose size, flavour and a cake message, then order on WhatsApp. Eggless options and same-day delivery before the daily cutoff.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/10891147/pexels-photo-10891147.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Baked with love, delivered fresh",
+    "description": "Pastel celebration cakes, custom designs, cupcakes and dessert boxes — baked to order in Dhaka and delivered fresh.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": null,
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#FFF7F2\">"
+  ]
+}

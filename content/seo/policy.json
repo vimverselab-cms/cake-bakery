@@ -1,0 +1,26 @@
+{
+  "title": "Policies — privacy, terms, refunds & delivery",
+  "description": "Privacy, terms, refund and delivery policies for our Dhaka bakery — advance payments, lead times, cancellations and delivery charges, all in plain language.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/10891147/pexels-photo-10891147.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Policies — everything in writing",
+    "description": "Privacy, terms, refunds and delivery, explained plainly.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": null,
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#FFF7F2\">"
+  ]
+}
